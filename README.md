@@ -1,16 +1,16 @@
-# Biomedical KG Pipeline
+# kg-enrich-rank
 
-Unified two-stage pipeline for **knowledge graph enrichment** (LLM-based NER + relation extraction) and **indication selection** (path-based and RotatE embedding ranking).
+Two-stage knowledge graph pipeline: enrich a graph from unstructured text, then rank candidate links with path scoring and RotatE embeddings.
 
 > **Note:** Legacy code remains in `part1_kg_enrichment/`, `part2_indication_selection/`, and `RotatE_Indication_Selection/` at the parent repository root. Use this package going forward.
 
 ## Repository layout
 
 ```
-biomedical-kg-pipeline/
+kg-enrich-rank/
 ├── src/kg/              # Shared schema, graph builder, validation
 ├── src/extraction/      # Stage 1: NER + relation extraction
-├── src/ranking/         # Stage 2: path + RotatE indication ranking
+├── src/ranking/         # Stage 2: path + RotatE ranking
 ├── data/                # Sample KG + text inputs (full DRKG parquet gitignored)
 ├── outputs/             # Example pipeline outputs
 ├── notebooks/           # End-to-end demo
@@ -20,7 +20,7 @@ biomedical-kg-pipeline/
 ## Setup
 
 ```bash
-cd biomedical-kg-pipeline
+cd kg-enrich-rank
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 cp .env.example .env   # set GEMINI_API_KEY for Stage 1
@@ -44,6 +44,8 @@ ln -s ../../data/embeddings data/embeddings
 
 ## Stage 1 — KG enrichment
 
+Extracts biomedical entities and relations from scientific text via LLM-based NER and relation extraction, then validates triplets against a knowledge graph schema.
+
 Runs sequentially: `ner` → `relation_extraction` → `validation`.
 
 ```bash
@@ -57,7 +59,9 @@ Outputs:
 - `_pipeline_state/ner_output.pkl`, `re_output.pkl` (gitignored)
 - `outputs/extracted_triplets.csv`
 
-## Stage 2 — Indication ranking
+## Stage 2 — Candidate ranking
+
+Ranks biomedical disease indications for a novel compound using graph traversal and RotatE embedding scoring.
 
 ```bash
 export PYTHONPATH=.
