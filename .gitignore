@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Environment
+.env
+.venv/
+venv/
+
+# Pipeline state and logs
+_pipeline_state/
+*.log
+
+# Large data artifacts (keep sample_kg.csv and lightweight text files)
+data/tables/*.parquet
+data/embeddings/
+data/results/
+*.pkl
+*.pt
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / IDE
+.DS_Store
+.cursor/
+.idea/
+.vscode/
+
+# Outputs are tracked as samples; uncomment to ignore regenerated outputs
+# outputs/*.csv
+# outputs/*.md

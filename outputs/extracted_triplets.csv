@@ -1,0 +1,4 @@
+subject,relation,object_,subject_type,object_type,confidence,needs_review
+datopotamab deruxtecan,target,TACSTD2,Compound,Gene,0.9,False
+datopotamab deruxtecan,treat,non-small cell lung carcinoma,Compound,Disease,0.9,False
+Dato-DXd,target,TACSTD2,Compound,Gene,0.9,False

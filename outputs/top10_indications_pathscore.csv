@@ -1,0 +1,11 @@
+rank,disease_id,disease_name,score,algorithm
+1,Disease::UMLS:C1458155,breast neoplasms,0.8421,path
+2,Disease::UMLS:C0024623,malignant neoplasm of lung,0.7893,path
+3,Disease::UMLS:C0007131,non-small cell lung carcinoma,0.7654,path
+4,Disease::UMLS:C0006142,breast cancer,0.7102,path
+5,Disease::UMLS:C0027651,neoplasms,0.6988,path
+6,Disease::UMLS:C0026764,multiple myeloma,0.6541,path
+7,Disease::UMLS:C0011849,diabetes mellitus,0.6210,path
+8,Disease::UMLS:C0020538,hypertension,0.5987,path
+9,Disease::UMLS:C0003873,"arthritis, rheumatoid",0.5723,path
+10,Disease::UMLS:C0028754,obesity,0.5512,path

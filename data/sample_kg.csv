@@ -1,0 +1,201 @@
+source_id,source_name,source_type,relation,target_id,target_name,target_type,edge_type
+Disease::UMLS:C0206620,"lymphangioma, cystic",Disease,other,Disease::UMLS:C0024221,lymphangioma,Disease,Disease:Disease
+Disease::UMLS:C0206620,"lymphangioma, cystic",Disease,broad,Disease::UMLS:C0027651,neoplasms,Disease,Disease:Disease
+Disease::UMLS:C0206620,"lymphangioma, cystic",Disease,other,Disease::UMLS:C0041408,turner syndrome,Disease,Disease:Disease
+Disease::UMLS:C0206644,"histiocytoma, benign fibrous",Disease,qualifies,Disease::UMLS:C0002991,dermatofibroma,Disease,Disease:Disease
+Disease::UMLS:C0206644,"histiocytoma, benign fibrous",Disease,other,Disease::UMLS:C0018916,hemangioma,Disease,Disease:Disease
+Disease::UMLS:C0206644,"histiocytoma, benign fibrous",Disease,other,Disease::UMLS:C1318543,giant cell tumor of tendon sheath,Disease,Disease:Disease
+Disease::UMLS:C0206644,"histiocytoma, benign fibrous",Disease,other,Disease::UMLS:C1334455,pulmonary sclerosing hemangioma,Disease,Disease:Disease
+Disease::UMLS:C0206644,"histiocytoma, benign fibrous",Disease,qualifies,Disease::UMLS:C1509147,histiocytoma,Disease,Disease:Disease
+Disease::UMLS:C0206647,dermatofibrosarcoma,Disease,qualifies,Disease::UMLS:C0016057,fibrosarcoma,Disease,Disease:Disease
+Disease::UMLS:C0206661,gonadoblastoma,Disease,other,Disease::UMLS:C0004903,beckwith-wiedemann syndrome,Disease,Disease:Disease
+Disease::UMLS:C0206661,gonadoblastoma,Disease,qualifies,Disease::UMLS:C0205851,"neoplasms, germ cell",Disease,Disease:Disease
+Disease::UMLS:C0220748,cartilage-hair hypoplasia,Disease,broad,Disease::UMLS:C0019569,hirschsprung disease,Disease,Disease:Disease
+Disease::UMLS:C0220748,cartilage-hair hypoplasia,Disease,broad,Disease::UMLS:C0029422,osteochondrodysplasias,Disease,Disease:Disease
+Disease::UMLS:C0220748,cartilage-hair hypoplasia,Disease,other,Disease::UMLS:C0265221,walker-warburg syndrome,Disease,Disease:Disease
+Disease::UMLS:C0220748,cartilage-hair hypoplasia,Disease,broad,Disease::UMLS:C0398686,primary immunodeficiency diseases,Disease,Disease:Disease
+Disease::UMLS:C0234974,simple partial seizures,Disease,broad,Disease::UMLS:C0014547,"epilepsies, partial",Disease,Disease:Disease
+Disease::UMLS:C0234974,simple partial seizures,Disease,other,Disease::UMLS:C0014556,"epilepsy, temporal lobe",Disease,Disease:Disease
+Disease::UMLS:C0234974,simple partial seizures,Disease,child,Disease::UMLS:C0016399,"epilepsy, partial, motor",Disease,Disease:Disease
+Disease::UMLS:C0234974,simple partial seizures,Disease,qualifies,Disease::UMLS:C0022333,jacksonian seizure,Disease,Disease:Disease
+Disease::UMLS:C0234974,simple partial seizures,Disease,broad,Disease::UMLS:C0027765,nervous system diseases,Disease,Disease:Disease
+Disease::UMLS:C0234974,simple partial seizures,Disease,other,Disease::UMLS:C0086240,"epilepsy, simple partial",Disease,Disease:Disease
+Disease::UMLS:C0234974,simple partial seizures,Disease,child,Disease::UMLS:C0270824,"seizures, visual",Disease,Disease:Disease
+Disease::UMLS:C0234974,simple partial seizures,Disease,other,Disease::UMLS:C0270831,"seizures, simple partial, special sensory symptoms",Disease,Disease:Disease
+Disease::UMLS:C0234974,simple partial seizures,Disease,other,Disease::UMLS:C0270847,"benign focal epilepsy, childhood",Disease,Disease:Disease
+Disease::UMLS:C0234974,simple partial seizures,Disease,other,Disease::UMLS:C0270857,"epilepsy, reflex",Disease,Disease:Disease
+Disease::UMLS:C0234974,simple partial seizures,Disease,other,Disease::UMLS:C0751115,abdominal epilepsy,Disease,Disease:Disease
+Disease::UMLS:C0234974,simple partial seizures,Disease,broad,Disease::UMLS:C0751495,"seizures, focal",Disease,Disease:Disease
+Disease::UMLS:C0234974,simple partial seizures,Disease,child,Disease::UMLS:C0751524,simple partial status epilepticus,Disease,Disease:Disease
+Disease::UMLS:C0236642,pick disease of the brain,Disease,other,Disease::UMLS:C0002395,alzheimer disease,Disease,Disease:Disease
+Disease::UMLS:C0236642,pick disease of the brain,Disease,qualifies,Disease::UMLS:C0011265,"dementia, presenile",Disease,Disease:Disease
+Disease::UMLS:C0236642,pick disease of the brain,Disease,other,Disease::UMLS:C0019247,hereditary diseases,Disease,Disease:Disease
+Disease::UMLS:C0236642,pick disease of the brain,Disease,qualifies,Disease::UMLS:C0282513,"aphasia, primary progressive",Disease,Disease:Disease
+Disease::UMLS:C0236642,pick disease of the brain,Disease,qualifies,Disease::UMLS:C0338451,frontotemporal dementia,Disease,Disease:Disease
+Disease::UMLS:C0236642,pick disease of the brain,Disease,other,Disease::UMLS:C0497327,dementia,Disease,Disease:Disease
+Disease::UMLS:C0236642,pick disease of the brain,Disease,broad,Disease::UMLS:C0524851,neurodegenerative diseases,Disease,Disease:Disease
+Disease::UMLS:C0236642,pick disease of the brain,Disease,qualifies,Disease::UMLS:C4041080,neurocognitive disorders,Disease,Disease:Disease
+Disease::UMLS:C0236733,amphetamine-related disorders,Disease,child,Disease::UMLS:C0236804,amphetamine addiction,Disease,Disease:Disease
+Disease::UMLS:C0236733,amphetamine-related disorders,Disease,child,Disease::UMLS:C0236807,amphetamine abuse,Disease,Disease:Disease
+Disease::UMLS:C0236818,selective mutism,Disease,broad,Disease::UMLS:C0004936,mental disorders,Disease,Disease:Disease
+Disease::UMLS:C0236818,selective mutism,Disease,broad,Disease::UMLS:C0026884,mutism,Disease,Disease:Disease
+Disease::UMLS:C0236818,selective mutism,Disease,other,Disease::UMLS:C0234477,kussmaul aphasia,Disease,Disease:Disease
+Disease::UMLS:C0236828,"articulation disorders, developmental",Disease,broad,Disease::UMLS:C0003635,apraxias,Disease,Disease:Disease
+Disease::UMLS:C0236828,"articulation disorders, developmental",Disease,broad,Disease::UMLS:C0003910,articulation disorders,Disease,Disease:Disease
+Disease::UMLS:C0236828,"articulation disorders, developmental",Disease,broad,Disease::UMLS:C0038131,stammering,Disease,Disease:Disease
+Disease::UMLS:C0236828,"articulation disorders, developmental",Disease,other,Disease::UMLS:C0392704,cortical deafness,Disease,Disease:Disease
+Disease::UMLS:C0236828,"articulation disorders, developmental",Disease,broad,Disease::UMLS:C3495144,"apraxia, articulatory",Disease,Disease:Disease
+Disease::UMLS:C0236828,"articulation disorders, developmental",Disease,other,Disease::UMLS:C3495145,dyslalia,Disease,Disease:Disease
+Disease::UMLS:C0236828,"articulation disorders, developmental",Disease,qualifies,Disease::UMLS:C4019167,speech sound disorder,Disease,Disease:Disease
+Disease::UMLS:C0242459,simple pulmonary eosinophilia,Disease,qualifies,Disease::UMLS:C0034068,pulmonary eosinophilia,Disease,Disease:Disease
+Disease::UMLS:C0242459,simple pulmonary eosinophilia,Disease,broad,Disease::UMLS:C0035204,respiration disorders,Disease,Disease:Disease
+Disease::UMLS:C0242459,simple pulmonary eosinophilia,Disease,broad,Disease::UMLS:C0035242,respiratory tract diseases,Disease,Disease:Disease
+Disease::UMLS:C0262469,embolic stroke,Disease,other,Disease::UMLS:C0007780,cerebral embolism,Disease,Disease:Disease
+Disease::UMLS:C0263505,alopecia universalis,Disease,broad,Disease::UMLS:C0002170,alopecia,Disease,Disease:Disease
+Disease::UMLS:C0263505,alopecia universalis,Disease,other,Disease::UMLS:C0002171,alopecia areata,Disease,Disease:Disease
+Disease::UMLS:C0263505,alopecia universalis,Disease,child,Disease::UMLS:C1863090,"alopecia, epilepsy, pyorrhea, mental subnormality",Disease,Disease:Disease
+Disease::UMLS:C0265233,fraser syndrome,Disease,other,Disease::UMLS:C0950122,frasier syndrome,Disease,Disease:Disease
+Disease::UMLS:C0265329,organoid nevus phakomatosis,Disease,other,Disease::UMLS:C3179502,linear verrucous epidermal nevus,Disease,Disease:Disease
+Disease::UMLS:C0265329,organoid nevus phakomatosis,Disease,other,Disease::UMLS:C4552097,"nevus, sebaceous of jadassohn",Disease,Disease:Disease
+Disease::UMLS:C0265449,pallister killian syndrome,Disease,broad,Disease::UMLS:C0008626,chromosome disorders,Disease,Disease:Disease
+Disease::UMLS:C0267034,cheilitis glandularis,Disease,broad,Disease::UMLS:C0007971,cheilitis,Disease,Disease:Disease
+Disease::UMLS:C0267034,cheilitis glandularis,Disease,qualifies,Disease::UMLS:C0023760,lip diseases,Disease,Disease:Disease
+Disease::UMLS:C0267034,cheilitis glandularis,Disease,broad,Disease::UMLS:C0037023,sialadenitis,Disease,Disease:Disease
+Disease::UMLS:C0270914,hmsn type ii,Disease,broad,Disease::UMLS:C0007959,charcot-marie-tooth disease,Disease,Disease:Disease
+Disease::UMLS:C0270914,hmsn type ii,Disease,other,Disease::UMLS:C0020072,hereditary sensory and autonomic neuropathy type ii,Disease,Disease:Disease
+Disease::UMLS:C0270914,hmsn type ii,Disease,qualifies,Disease::UMLS:C0027888,hereditary sensory and motor neuropathy,Disease,Disease:Disease
+Disease::UMLS:C0270914,hmsn type ii,Disease,other,Disease::UMLS:C0039144,syringomyelia,Disease,Disease:Disease
+Disease::UMLS:C0270914,hmsn type ii,Disease,child,Disease::UMLS:C1832274,"charcot-marie-tooth disease, type 2d",Disease,Disease:Disease
+Disease::UMLS:C0270914,hmsn type ii,Disease,child,Disease::UMLS:C1833219,"charcot-marie-tooth disease, type 2b",Disease,Disease:Disease
+Disease::UMLS:C0270914,hmsn type ii,Disease,child,Disease::UMLS:C1842983,"charcot-marie-tooth disease, type 2k",Disease,Disease:Disease
+Disease::UMLS:C0270914,hmsn type ii,Disease,child,Disease::UMLS:C1843153,"charcot-marie-tooth disease, type 2j",Disease,Disease:Disease
+Disease::UMLS:C0270914,hmsn type ii,Disease,child,Disease::UMLS:C1843173,"charcot-marie-tooth disease, type 2h",Disease,Disease:Disease
+Disease::UMLS:C0270914,hmsn type ii,Disease,child,Disease::UMLS:C1843225,"charcot-marie-tooth disease, type 2e",Disease,Disease:Disease
+Disease::UMLS:C0270914,hmsn type ii,Disease,child,Disease::UMLS:C1847823,"charcot-marie-tooth disease, type 2f",Disease,Disease:Disease
+Disease::UMLS:C0270914,hmsn type ii,Disease,child,Disease::UMLS:C2079538,"charcot-marie-tooth disease, type 2a",Disease,Disease:Disease
+Disease::UMLS:C0270914,hmsn type ii,Disease,other,Disease::UMLS:C3854373,morvan disease,Disease,Disease:Disease
+Disease::UMLS:C0270914,hmsn type ii,Disease,child,Disease::UMLS:C3888087,"charcot-marie-tooth disease, type 2i",Disease,Disease:Disease
+Disease::UMLS:C0271383,symptomatic nystagmus,Disease,broad,Disease::UMLS:C0028738,"nystagmus, pathologic",Disease,Disease:Disease
+Disease::UMLS:C0271383,symptomatic nystagmus,Disease,other,Disease::UMLS:C0271382,periodic alternating nystagmus,Disease,Disease:Disease
+Disease::UMLS:C0271683,"polyneuropathy, motor",Disease,broad,Disease::UMLS:C0152025,polyneuropathies,Disease,Disease:Disease
+Disease::UMLS:C0271683,"polyneuropathy, motor",Disease,qualifies,Disease::UMLS:C0235025,"neuritis, motor",Disease,Disease:Disease
+Disease::UMLS:C0271683,"polyneuropathy, motor",Disease,other,Disease::UMLS:C0751449,"polyneuropathy, acquired",Disease,Disease:Disease
+Disease::UMLS:C0271742,achalasia addisonianism alacrimia syndrome,Disease,broad,Disease::UMLS:C0001623,adrenal insufficiency,Disease,Disease:Disease
+Disease::UMLS:C0271742,achalasia addisonianism alacrimia syndrome,Disease,broad,Disease::UMLS:C0014848,esophageal achalasia,Disease,Disease:Disease
+Disease::UMLS:C0276275,parvoviridae infections,Disease,child,Disease::UMLS:C0002016,aleutian mink disease,Disease,Disease:Disease
+Disease::UMLS:C0276275,parvoviridae infections,Disease,child,Disease::UMLS:C0015765,feline panleukopenia,Disease,Disease:Disease
+Disease::UMLS:C0276275,parvoviridae infections,Disease,child,Disease::UMLS:C0085273,erythema infectiosum,Disease,Disease:Disease
+Disease::UMLS:C0276275,parvoviridae infections,Disease,child,Disease::UMLS:C0205882,"infections, parvovirus",Disease,Disease:Disease
+Disease::UMLS:C0276275,parvoviridae infections,Disease,child,Disease::UMLS:C1720999,mink viral enteritis,Disease,Disease:Disease
+Disease::UMLS:C0334587,astroblastoma,Disease,broad,Disease::UMLS:C0206715,"neoplasms, neuroepithelial",Disease,Disease:Disease
+Disease::UMLS:C0334587,astroblastoma,Disease,other,Disease::UMLS:C0334576,gliomatosis cerebri,Disease,Disease:Disease
+Disease::UMLS:C0334587,astroblastoma,Disease,other,Disease::UMLS:C0555199,"spongioblastoma, polar",Disease,Disease:Disease
+Disease::UMLS:C0334587,astroblastoma,Disease,other,Disease::UMLS:C0751677,ependymoastrocytoma,Disease,Disease:Disease
+Disease::UMLS:C0338462,semantic dementia,Disease,other,Disease::UMLS:C0011265,"dementia, presenile",Disease,Disease:Disease
+Disease::UMLS:C0338462,semantic dementia,Disease,broad,Disease::UMLS:C0338451,frontotemporal dementia,Disease,Disease:Disease
+Disease::UMLS:C0338462,semantic dementia,Disease,other,Disease::UMLS:C0497327,dementia,Disease,Disease:Disease
+Disease::UMLS:C0338508,"optic atrophy, autosomal dominant",Disease,other,Disease::UMLS:C0029124,optic atrophy,Disease,Disease:Disease
+Disease::UMLS:C0338508,"optic atrophy, autosomal dominant",Disease,other,Disease::UMLS:C0029125,"optic atrophies, hereditary",Disease,Disease:Disease
+Disease::UMLS:C0339730,"blindness, acquired",Disease,other,Disease::UMLS:C0271215,"blindness, legal",Disease,Disease:Disease
+Disease::UMLS:C0339730,"blindness, acquired",Disease,other,Disease::UMLS:C0376288,amaurosis,Disease,Disease:Disease
+Disease::UMLS:C0339730,"blindness, acquired",Disease,broad,Disease::UMLS:C0456909,blindness,Disease,Disease:Disease
+Disease::UMLS:C0339730,"blindness, acquired",Disease,other,Disease::UMLS:C1879328,"blindness, bilateral",Disease,Disease:Disease
+Disease::UMLS:C0342881,homozygous familial hypercholesterolemia,Disease,other,Disease::UMLS:C0020445,hyperlipoproteinemia type ii,Disease,Disease:Disease
+Disease::UMLS:C0342881,homozygous familial hypercholesterolemia,Disease,qualifies,Disease::UMLS:C0745103,hyperlipoproteinemia type iia,Disease,Disease:Disease
+Disease::UMLS:C0343640,african lymphoma,Disease,qualifies,Disease::UMLS:C0006413,burkitt lymphoma,Disease,Disease:Disease
+Disease::UMLS:C0343640,african lymphoma,Disease,other,Disease::UMLS:C0041364,tumor lysis syndrome,Disease,Disease:Disease
+Disease::UMLS:C0343640,african lymphoma,Disease,other,Disease::UMLS:C0277550,endemic diseases,Disease,Disease:Disease
+Disease::UMLS:C0343640,african lymphoma,Disease,other,Disease::UMLS:C0497156,lymphadenopathy,Disease,Disease:Disease
+Disease::UMLS:C0343771,human ehrlichiosis,Disease,broad,Disease::UMLS:C0085399,ehrlichiosis,Disease,Disease:Disease
+Disease::UMLS:C0343771,human ehrlichiosis,Disease,child,Disease::UMLS:C2711397,ehrlichia ewingii infection,Disease,Disease:Disease
+Disease::UMLS:C0344452,microprolactinoma,Disease,other,Disease::UMLS:C0001430,adenoma,Disease,Disease:Disease
+Disease::UMLS:C0344452,microprolactinoma,Disease,broad,Disease::UMLS:C0033375,prolactinoma,Disease,Disease:Disease
+Disease::UMLS:C0376670,"pancreatitis, alcoholic",Disease,qualifies,Disease::UMLS:C0030305,pancreatitis,Disease,Disease:Disease
+Disease::UMLS:C0376670,"pancreatitis, alcoholic",Disease,qualifies,Disease::UMLS:C0085762,alcohol abuse,Disease,Disease:Disease
+Disease::UMLS:C0376670,"pancreatitis, alcoholic",Disease,broad,Disease::UMLS:C0236664,alcohol-related disorders,Disease,Disease:Disease
+Disease::UMLS:C0376670,"pancreatitis, alcoholic",Disease,qualifies,Disease::UMLS:C0740858,substance abuse,Disease,Disease:Disease
+Disease::UMLS:C0376703,"dermatitis, periocular",Disease,other,Disease::UMLS:C0011603,dermatitis,Disease,Disease:Disease
+Disease::UMLS:C0376703,"dermatitis, periocular",Disease,broad,Disease::UMLS:C0263449,"dermatitis, perioral",Disease,Disease:Disease
+Disease::UMLS:C0392331,arachnophobia,Disease,qualifies,Disease::UMLS:C0233711,zoophobia,Disease,Disease:Disease
+Disease::UMLS:C0392331,arachnophobia,Disease,other,Disease::UMLS:C0236801,"phobia, specific",Disease,Disease:Disease
+Disease::UMLS:C0392331,arachnophobia,Disease,broad,Disease::UMLS:C0349231,phobic disorders,Disease,Disease:Disease
+Disease::UMLS:C0392775,cystic medial necrosis of aorta,Disease,other,Disease::UMLS:C0340643,aortic dissection,Disease,Disease:Disease
+Disease::UMLS:C0393688,"epilepsy, opercular",Disease,broad,Disease::UMLS:C0085541,"epilepsy, frontal lobe",Disease,Disease:Disease
+Disease::UMLS:C0393688,"epilepsy, opercular",Disease,other,Disease::UMLS:C0751642,"epilepsy, anterior fronto-polar",Disease,Disease:Disease
+Disease::UMLS:C0398623,thrombophilia,Disease,broad,Disease::UMLS:C0005779,blood coagulation disorders,Disease,Disease:Disease
+Disease::UMLS:C0398623,thrombophilia,Disease,qualifies,Disease::UMLS:C0007787,"ischemic attack, transient",Disease,Disease:Disease
+Disease::UMLS:C0398623,thrombophilia,Disease,child,Disease::UMLS:C0012739,disseminated intravascular coagulation,Disease,Disease:Disease
+Disease::UMLS:C0398623,thrombophilia,Disease,child,Disease::UMLS:C0034155,"purpura, thrombotic thrombocytopenic",Disease,Disease:Disease
+Disease::UMLS:C0398623,thrombophilia,Disease,qualifies,Disease::UMLS:C0038454,stroke,Disease,Disease:Disease
+Disease::UMLS:C0398623,thrombophilia,Disease,qualifies,Disease::UMLS:C0149871,deep vein thrombosis,Disease,Disease:Disease
+Disease::UMLS:C0398623,thrombophilia,Disease,child,Disease::UMLS:C0242666,protein s deficiency,Disease,Disease:Disease
+Disease::UMLS:C0398623,thrombophilia,Disease,child,Disease::UMLS:C0272375,antithrombin iii deficiency,Disease,Disease:Disease
+Disease::UMLS:C0398623,thrombophilia,Disease,child,Disease::UMLS:C0398625,protein c deficiency,Disease,Disease:Disease
+Disease::UMLS:C0398623,thrombophilia,Disease,child,Disease::UMLS:C0600433,activated protein c resistance,Disease,Disease:Disease
+Disease::UMLS:C0398623,thrombophilia,Disease,child,Disease::UMLS:C2584620,"thrombophilia, hereditary",Disease,Disease:Disease
+Disease::UMLS:C0406502,"telangiectasia, hereditary benign",Disease,other,Disease::UMLS:C0039445,"telangiectasia, hereditary hemorrhagic",Disease,Disease:Disease
+Disease::UMLS:C0406502,"telangiectasia, hereditary benign",Disease,other,Disease::UMLS:C0473555,"telangiectasia, generalized essential",Disease,Disease:Disease
+Disease::UMLS:C0406608,pelvic lipomatosis,Disease,broad,Disease::UMLS:C0005686,urinary bladder diseases,Disease,Disease:Disease
+Disease::UMLS:C0406608,pelvic lipomatosis,Disease,broad,Disease::UMLS:C0023801,lipomatosis,Disease,Disease:Disease
+Disease::UMLS:C0406723,"growth retardation, alopecia, pseudoanodontia and optic atrophy",Disease,broad,Disease::UMLS:C0002170,alopecia,Disease,Disease:Disease
+Disease::UMLS:C0406723,"growth retardation, alopecia, pseudoanodontia and optic atrophy",Disease,broad,Disease::UMLS:C0029125,"optic atrophies, hereditary",Disease,Disease:Disease
+Disease::UMLS:C0406723,"growth retardation, alopecia, pseudoanodontia and optic atrophy",Disease,other,Disease::UMLS:C2930960,freire-maia odontotrichomelic syndrome,Disease,Disease:Disease
+Disease::UMLS:C0406803,syringocystadenoma papilliferum,Disease,other,Disease::UMLS:C0018552,hamartoma,Disease,Disease:Disease
+Disease::UMLS:C0406803,syringocystadenoma papilliferum,Disease,other,Disease::UMLS:C0019522,"adenoma, sweat gland",Disease,Disease:Disease
+Disease::UMLS:C0406803,syringocystadenoma papilliferum,Disease,qualifies,Disease::UMLS:C0038987,sweat gland neoplasms,Disease,Disease:Disease
+Disease::UMLS:C0406803,syringocystadenoma papilliferum,Disease,other,Disease::UMLS:C0265316,neurocutaneous syndromes,Disease,Disease:Disease
+Disease::UMLS:C0406803,syringocystadenoma papilliferum,Disease,other,Disease::UMLS:C4552097,"nevus, sebaceous of jadassohn",Disease,Disease:Disease
+Disease::UMLS:C0431109,choroid plexus carcinoma,Disease,broad,Disease::UMLS:C0007097,carcinoma,Disease,Disease:Disease
+Disease::UMLS:C0431109,choroid plexus carcinoma,Disease,other,Disease::UMLS:C0038379,strabismus,Disease,Disease:Disease
+Disease::UMLS:C0431109,choroid plexus carcinoma,Disease,broad,Disease::UMLS:C0085138,choroid plexus neoplasms,Disease,Disease:Disease
+Disease::UMLS:C0431109,choroid plexus carcinoma,Disease,other,Disease::UMLS:C0085390,li-fraumeni syndrome,Disease,Disease:Disease
+Disease::UMLS:C0431109,choroid plexus carcinoma,Disease,other,Disease::UMLS:C0205770,"papilloma, choroid plexus",Disease,Disease:Disease
+Disease::UMLS:C0431109,choroid plexus carcinoma,Disease,other,Disease::UMLS:C1836327,rhabdoid tumor predisposition syndrome 1,Disease,Disease:Disease
+Disease::UMLS:C0431109,choroid plexus carcinoma,Disease,other,Disease::UMLS:C2750074,rhabdoid tumor predisposition syndrome 2,Disease,Disease:Disease
+Disease::UMLS:C0456516,"median neuropathy, proximal",Disease,other,Disease::UMLS:C0007286,carpal tunnel syndrome,Disease,Disease:Disease
+Disease::UMLS:C0456516,"median neuropathy, proximal",Disease,broad,Disease::UMLS:C0751922,median neuropathy,Disease,Disease:Disease
+Disease::UMLS:C0472381,posterior circulation transient ischemic attack,Disease,child,Disease::UMLS:C0004812,basilar artery insufficiency,Disease,Disease:Disease
+Disease::UMLS:C0472381,posterior circulation transient ischemic attack,Disease,broad,Disease::UMLS:C0007787,"ischemic attack, transient",Disease,Disease:Disease
+Disease::UMLS:C0472381,posterior circulation transient ischemic attack,Disease,other,Disease::UMLS:C0042568,vertebrobasilar insufficiency,Disease,Disease:Disease
+Disease::UMLS:C0472381,posterior circulation transient ischemic attack,Disease,other,Disease::UMLS:C1527335,"transient ischemic attack, anterior circulation",Disease,Disease:Disease
+Disease::UMLS:C0520679,"sleep apnea, obstructive",Disease,child,Disease::UMLS:C0031880,obesity hypoventilation syndrome,Disease,Disease:Disease
+Disease::UMLS:C0520679,"sleep apnea, obstructive",Disease,qualifies,Disease::UMLS:C0037315,sleep apnea syndromes,Disease,Disease:Disease
+Disease::UMLS:C0520679,"sleep apnea, obstructive",Disease,qualifies,Disease::UMLS:C4042891,sleep wake disorders,Disease,Disease:Disease
+Disease::UMLS:C0549160,north asian tick typhus,Disease,other,Disease::UMLS:C0006060,boutonneuse fever,Disease,Disease:Disease
+Disease::UMLS:C0549160,north asian tick typhus,Disease,broad,Disease::UMLS:C0035585,rickettsia infections,Disease,Disease:Disease
+Disease::UMLS:C0549160,north asian tick typhus,Disease,broad,Disease::UMLS:C0038041,spotted fever group rickettsiosis,Disease,Disease:Disease
+Disease::UMLS:C0574083,barth syndrome,Disease,other,Disease::UMLS:C2717907,isolated noncompaction of the ventricular myocardium,Disease,Disease:Disease
+Disease::UMLS:C0600268,granulomatous cheilitis,Disease,other,Disease::UMLS:C0023760,lip diseases,Disease,Disease:Disease
+Disease::UMLS:C0600268,granulomatous cheilitis,Disease,broad,Disease::UMLS:C0025235,melkersson-rosenthal syndrome,Disease,Disease:Disease
+Disease::UMLS:C0684337,"neuroectodermal tumors, primitive, peripheral",Disease,other,Disease::UMLS:C0002871,anemia,Disease,Disease:Disease
+Disease::UMLS:C0684337,"neuroectodermal tumors, primitive, peripheral",Disease,broad,Disease::UMLS:C0005967,bone neoplasms,Disease,Disease:Disease
+Disease::UMLS:C0684337,"neuroectodermal tumors, primitive, peripheral",Disease,child,Disease::UMLS:C0027819,neuroblastoma,Disease,Disease:Disease
+Disease::UMLS:C0684337,"neuroectodermal tumors, primitive, peripheral",Disease,broad,Disease::UMLS:C0206093,neuroectodermal tumors,Disease,Disease:Disease
+Disease::UMLS:C0684337,"neuroectodermal tumors, primitive, peripheral",Disease,other,Disease::UMLS:C0206652,"sarcoma, small cell",Disease,Disease:Disease
+Disease::UMLS:C0684337,"neuroectodermal tumors, primitive, peripheral",Disease,broad,Disease::UMLS:C0206663,"neuroectodermal tumors, primitive",Disease,Disease:Disease
+Disease::UMLS:C0684337,"neuroectodermal tumors, primitive, peripheral",Disease,other,Disease::UMLS:C0553580,"sarcoma, ewing",Disease,Disease:Disease
+Disease::UMLS:C0684337,"neuroectodermal tumors, primitive, peripheral",Disease,child,Disease::UMLS:C0877849,askin tumor,Disease,Disease:Disease
+Disease::UMLS:C0684337,"neuroectodermal tumors, primitive, peripheral",Disease,broad,Disease::UMLS:C1261473,sarcoma,Disease,Disease:Disease
+Disease::UMLS:C0685838,gonadal dysgenesis xx type deafness,Disease,broad,Disease::UMLS:C0018784,"hearing loss, sensorineural",Disease,Disease:Disease
+Disease::UMLS:C0685838,gonadal dysgenesis xx type deafness,Disease,other,Disease::UMLS:C0085215,primary ovarian insufficiency,Disease,Disease:Disease
+Disease::UMLS:C0685938,cancer of gastrointestinal tract,Disease,qualifies,Disease::UMLS:C0003123,anorexia,Disease,Disease:Disease
+Disease::UMLS:C0685938,cancer of gastrointestinal tract,Disease,other,Disease::UMLS:C0006826,cancer,Disease,Disease:Disease
+Disease::UMLS:C0685938,cancer of gastrointestinal tract,Disease,child,Disease::UMLS:C0007113,cancer of rectum,Disease,Disease:Disease
+Disease::UMLS:C0685938,cancer of gastrointestinal tract,Disease,qualifies,Disease::UMLS:C0012243,digestive system neoplasms,Disease,Disease:Disease
+Disease::UMLS:C0685938,cancer of gastrointestinal tract,Disease,broad,Disease::UMLS:C0017178,gastrointestinal diseases,Disease,Disease:Disease
+Disease::UMLS:C0685938,cancer of gastrointestinal tract,Disease,qualifies,Disease::UMLS:C0017185,gastrointestinal neoplasms,Disease,Disease:Disease
+Disease::UMLS:C0685938,cancer of gastrointestinal tract,Disease,child,Disease::UMLS:C0024623,cancer of stomach,Disease,Disease:Disease
+Disease::UMLS:C0685938,cancer of gastrointestinal tract,Disease,broad,Disease::UMLS:C0027651,neoplasms,Disease,Disease:Disease
+Disease::UMLS:C0685938,cancer of gastrointestinal tract,Disease,qualifies,Disease::UMLS:C0242379,lung cancer,Disease,Disease:Disease
+Disease::UMLS:C0685938,cancer of gastrointestinal tract,Disease,child,Disease::UMLS:C0346627,cancer of intestines,Disease,Disease:Disease
+Disease::UMLS:C0685938,cancer of gastrointestinal tract,Disease,child,Disease::UMLS:C0346647,cancer of pancreas,Disease,Disease:Disease
+Disease::UMLS:C0685938,cancer of gastrointestinal tract,Disease,child,Disease::UMLS:C0496779,appendiceal cancer,Disease,Disease:Disease
+Disease::UMLS:C0685938,cancer of gastrointestinal tract,Disease,child,Disease::UMLS:C0546837,cancer of esophagus,Disease,Disease:Disease
+Disease::UMLS:C0685938,cancer of gastrointestinal tract,Disease,other,Disease::UMLS:C0751075,cancer of digestive system,Disease,Disease:Disease
+Disease::UMLS:C0685938,cancer of gastrointestinal tract,Disease,child,Disease::UMLS:C1847319,carney-stratakis syndrome,Disease,Disease:Disease
+Disease::UMLS:C0750946,"nervous system diseases, sympathetic",Disease,child,Disease::UMLS:C0019937,horner syndrome,Disease,Disease:Disease
+Disease::UMLS:C0750946,"nervous system diseases, sympathetic",Disease,broad,Disease::UMLS:C0027765,nervous system diseases,Disease,Disease:Disease
+Disease::UMLS:C0750946,"nervous system diseases, sympathetic",Disease,child,Disease::UMLS:C0270869,raeder paratrigeminal syndrome,Disease,Disease:Disease
+Disease::UMLS:C0750946,"nervous system diseases, sympathetic",Disease,other,Disease::UMLS:C1145628,autonomic nervous system diseases,Disease,Disease:Disease
+Disease::UMLS:C0750946,"nervous system diseases, sympathetic",Disease,child,Disease::UMLS:C1847319,carney-stratakis syndrome,Disease,Disease:Disease
+Disease::UMLS:C0751203,"horner syndrome, acquired",Disease,broad,Disease::UMLS:C0019937,horner syndrome,Disease,Disease:Disease

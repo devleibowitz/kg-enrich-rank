@@ -1,0 +1,6 @@
+datopotamab deruxtecan | targets | TROP2 | Compound | Gene
+DXd | targets | topoisomerase I inhibitor | Compound | Gene
+Dato-DXd | inhibits | topoisomerase I inhibitor | Compound | Gene
+Dato-DXd | binds | TROP2 | Compound | Gene
+Dato-DXd | treats | NSCLC | Compound | Disease
+DXd | targets | TROP2

@@ -1,0 +1,28 @@
+# External configuration for the KG enrichment pipeline.
+# Data paths are relative to the repository root (biomedical-kg-pipeline/).
+
+paths:
+  tables_dir: data/tables/
+  texts_dir: data/texts/
+  input_text_file: dato_dxd_text.txt
+  drkg_table: drkg1.parquet
+  ground_truth:
+    ner: ground_truth_ner.txt
+    kg_resolution: ground_truth_kg_resolution.txt
+    triplets: ground_truth_resolved_triplets.txt
+  pipeline_state:
+    ner_output: _pipeline_state/ner_output.pkl
+    re_output: _pipeline_state/re_output.pkl
+  outputs:
+    extracted_triplets: outputs/extracted_triplets.csv
+
+models:
+  gemini_model: gemini-2.5-flash
+
+api:
+  gemini_api_key_env: GEMINI_API_KEY
+
+hgnc:
+  base_url: http://rest.genenames.org/search/
+  timeout: 10
+  accept_header: application/json

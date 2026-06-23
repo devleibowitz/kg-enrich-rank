@@ -1,0 +1,11 @@
+rank,disease_id,disease_name,score,algorithm
+1,Disease::UMLS:C1458155,breast neoplasms,-7.0593,rotate
+2,Disease::UMLS:C0021368,inflammation,-7.1556,rotate
+3,Disease::UMLS:C0027651,neoplasms,-7.2543,rotate
+4,Disease::UMLS:C0019693,hiv infections,-7.3710,rotate
+5,Disease::UMLS:C0023467,"leukemia, myeloid, acute",-7.3776,rotate
+6,Disease::UMLS:C0011849,diabetes mellitus,-7.4139,rotate
+7,Disease::UMLS:C0003873,"arthritis, rheumatoid",-7.4318,rotate
+8,Disease::UMLS:C0026764,multiple myeloma,-7.4323,rotate
+9,Disease::UMLS:C0020538,hypertension,-7.4390,rotate
+10,Disease::UMLS:C0028754,obesity,-7.4685,rotate

@@ -1,0 +1,8 @@
+Trophoblast cell surface antigen 2 | Gene
+TROP2 | Gene
+datopotamab deruxtecan | Compound
+Dato-DXd | Compound
+DS-1062a | Compound
+topoisomerase I inhibitor | Compound
+DXd | Compound
+NSCLC | Disease

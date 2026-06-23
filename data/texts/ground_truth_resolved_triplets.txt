@@ -1,0 +1,6 @@
+datopotamab deruxtecan | target | tacstd2 | Compound | Gene
+DXd | target | TOP1 | Compound | Gene
+datopotamab deruxtecan | inhibition | TOP1 | Compound | Gene
+datopotamab deruxtecan | binding | tacstd2 | Compound | Gene
+datopotamab deruxtecan | treat | non-small cell lung cancer | Compound | Disease
+DXd | target | tacstd2 | Compound | Gene
